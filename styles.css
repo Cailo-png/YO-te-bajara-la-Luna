@@ -1,0 +1,261 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('img/moon.png');
+  background-size: cover;         /* Ajusta la imagen para cubrir toda la pantalla */
+  background-position: center;    /* Centra la imagen */
+  background-repeat: no-repeat;   /* Evita que se repita */
+  background-attachment: fixed;   /* Hace que el fondo no se mueva al hacer scroll */
+  font-family: 'Arial', sans-serif;
+  color: white;                   /* Para que el texto se vea sobre el fondo oscuro */
+}
+
+.icon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.icon img {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.icon.left {
+  order: 1;
+}
+
+.icon.right {
+  order: 2;
+}
+
+.icon.center {
+  order: 3;
+  margin: 0 20px;
+}
+.icon img {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+.icon img {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+.icon {
+  display: inline-block;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  text-decoration: none;
+}
+
+body.mensaje {
+  background-image: url('img/fondo_espacio_pixel.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  color: white;
+  font-family: 'Courier New', monospace;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 24px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  text-decoration: none;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton-volver:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.mensaje-biblico {
+  text-align: center;
+  color: #ffffff; /* morado intenso y vibrante */
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  margin: 40px auto;
+  max-width: 700px;
+  background-color: rgba(0, 0, 0, 0.4); /* fondo oscuro translúcido */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(128, 0, 255, 0.6); /* sombra morada fuerte */
+  line-height: 1.6;
+}
+
+.mensaje-biblico em {
+  color: #ffffff; /* violeta eléctrico para destacar */
+  font-style: italic;
+  font-size: 20px;
+}
+
+
+body {
+  background-color: #fdf6f0; /* fondo suave tipo papel */
+  font-family: 'Georgia', serif; /* estilo clásico de novela */
+  color: #4b2e2e; /* marrón cálido y legible */
+  margin: 0;
+  padding: 40px;
+}
+
+.mensaje-contenido {
+  max-width: 700px;
+  margin: auto;
+  background-color: #fffaf5;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(75, 46, 46, 0.2);
+  border: 1px solid #e0cfc2;
+}
+
+.mensaje-contenido h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #6b3e3e;
+}
+
+.mensaje-contenido p {
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #6b3e3e;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton-volver:hover {
+  background-color: #4b2e2e;
+}
+
+body {
+  background-color: #fffbea; /* tono cálido como luz de mañana */
+  font-family: 'Palatino Linotype', serif;
+  color: #5a4a2f; /* marrón suave */
+  margin: 0;
+  padding: 40px;
+}
+
+.mensaje-contenido {
+  max-width: 700px;
+  margin: auto;
+  background-color: #fffdf5;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(90, 74, 47, 0.2);
+  border: 1px solid #e8dcb5;
+}
+
+.mensaje-contenido h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #c29200; /* dorado girasol */
+}
+
+.mensaje-contenido p {
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #c29200;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton-volver:hover {
+  background-color: #a37a00;
+}
+
+body {
+  background-color: #f0f8ff; /* azul suave como un suspiro */
+  font-family: 'Segoe UI', sans-serif;
+  color: #3a3a3a;
+  margin: 0;
+  padding: 40px;
+}
+
+.mensaje-contenido {
+  max-width: 700px;
+  margin: auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(58, 58, 58, 0.15);
+  border: 1px solid #cde0f0;
+}
+
+.mensaje-contenido h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #5f8ca3; /* azul ternura */
+}
+
+.mensaje-contenido p {
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #5f8ca3;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton-volver:hover {
+  background-color: #40677c;
+}

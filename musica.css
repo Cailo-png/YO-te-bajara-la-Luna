@@ -1,0 +1,46 @@
+body {
+  background-color: #f3f0ff; /* tono suave como nota musical */
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #3a2b4f; /* violeta profundo */
+  margin: 0;
+  padding: 40px;
+}
+
+.mensaje-contenido {
+  max-width: 700px;
+  margin: auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(58, 43, 79, 0.2);
+  border: 1px solid #d5c8f0;
+}
+
+.mensaje-contenido h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #7a5ca3; /* tono musical romántico */
+}
+
+.mensaje-contenido p {
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #7a5ca3;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton-volver:hover {
+  background-color: #5a3f7c;
+}

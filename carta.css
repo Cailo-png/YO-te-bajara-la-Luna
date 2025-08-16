@@ -1,0 +1,47 @@
+body {
+  background-color: #fff8f2; /* tono cálido como papel antiguo */
+  font-family: 'Georgia', serif;
+  color: #5a3e36; /* marrón romántico */
+  margin: 0;
+  padding: 40px;
+}
+
+.mensaje-contenido {
+  max-width: 750px;
+  margin: auto;
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 0 14px rgba(90, 62, 54, 0.2);
+  border: 1px solid #e4cfc3;
+}
+
+.mensaje-contenido h1 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #a86c5d; /* tono de carta amorosa */
+}
+
+.mensaje-contenido p {
+  font-size: 19px;
+  line-height: 1.8;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.boton-volver {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #a86c5d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton-volver:hover {
+  background-color: #7d4e42;
+}
